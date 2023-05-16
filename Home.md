@@ -1,12 +1,12 @@
 # Welcome to the ticket_store wiki!
 
 The application contains from the 3 part
-- Сlient's ticket store
-- Supervisor's application for ticket verification
-- App for tracking ticket sales statistics
+- Chert-o-polokh - Сlient's ticket store
+- Turnstile - Supervisor's application for ticket verification
+- Admin panel - App for tracking ticket sales statistics
 
-### Client's ticket store
-Scenario 1: User can buy the ticket to the event
+### Chert-o-polokh - Сlient's ticket store
+Scenario 1: As a Client I want to be able to buy ticket to the show
 1. Navigate to https://demo.chertopolokh.ru
 2. Click "BUY TICKETS" for Demo artist event
 3. The following pop-up message should be displayed
@@ -16,7 +16,8 @@ Scenario 1: User can buy the ticket to the event
 4. Click "BUY TICKETS"
 5. User should be redirected to the YooMoney page with the credit card and email information form
 6. Fill the credit card and email information and make payment
-7. 
+7. You should get the email with tickets for demo artist in attachments
 
-
-
+### Turnstile - Supervisor's application for ticket verification
+Scenario 2: As a Supervisor I want to validate ticket
+1. Navigate to https://demo.chertopolokh.ru/turnstile from the mobile device
