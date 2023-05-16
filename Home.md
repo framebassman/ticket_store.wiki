@@ -48,3 +48,8 @@ Scenario 5: As a Supervisor I want to be able to decline invalid ticket number
 2. Press 'Manual mode'
 3. Type the random number as a ticket number
 4. Verify that you have sign that this ticket is not valid
+
+### Admin panel - App for tracking ticket sales statistics
+Scenario 6: As a Merchant I want to be able to see the results of the sales
+1. Navigate to https://demo.chertopolokh.ru/kabinet/ with demo@chertopolokh.ru login and 12345678 password
+2. 
