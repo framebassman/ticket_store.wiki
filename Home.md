@@ -19,11 +19,32 @@ Scenario 1: As a Client I want to be able to buy ticket to the show
 7. You should get the email with tickets for demo artist in attachments
 
 ### Turnstile - Supervisor's application for ticket verification
-Scenario 2: As a Supervisor I want to be able to verify valid ticket
+Scenario 2: As a Supervisor I want to be able to verify valid ticket barcode
 1. Navigate to https://demo.chertopolokh.ru/turnstile from the mobile device
 2. There are two buttons at the bottom of the page - Scan ticket and Manual mode
 3. Press 'Scan ticket'
-4. There is a button 'Start' on display, tap them
+4. There is a button 'Start' on the display, tap it
 5. Allow this web application to access the camera on this device
 6. Scan ticket from the previous scenario
 7. Verify that you have sign that this ticket is valid
+
+Scenario 3: As a Supervisor I want to be able to decline invalid ticket barcode
+1. Navigate to https://demo.chertopolokh.ru/turnstile from the mobile device
+2. Press 'Scan ticket'
+3. There is a button 'Start' on the display, tap it
+4. Allow this web application to access the camera on this device
+5. Generate random barcode via https://barcode.tec-it.com/
+6. Scan invalid barcode
+7. Verify that you have sign that this ticket is not valid
+
+Scenario 4: As a Supervisor I want to be able to verify valid ticket number
+1. Navigate to https://demo.chertopolokh.ru/turnstile from the mobile device
+2. Press 'Manual mode'
+3. Type the ticket number from the Scenario 1
+4. Verify that you have sign that this ticket is valid
+
+Scenario 5: As a Supervisor I want to be able to decline invalid ticket number
+1. Navigate to https://demo.chertopolokh.ru/turnstile from the mobile device
+2. Press 'Manual mode'
+3. Type the random number as a ticket number
+4. Verify that you have sign that this ticket is not valid
