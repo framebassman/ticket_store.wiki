@@ -21,3 +21,9 @@ Scenario 1: As a Client I want to be able to buy ticket to the show
 ### Turnstile - Supervisor's application for ticket verification
 Scenario 2: As a Supervisor I want to validate ticket
 1. Navigate to https://demo.chertopolokh.ru/turnstile from the mobile device
+2. There are two buttons at the bottom of the page - Scan ticket and Manual mode
+3. Press 'Scan ticket'
+4. There is a button 'Start' on display, tap them
+5. Allow this web application to access the camera on this device
+6. Scan ticket from the previous scenario
+7. Verify that you have sign that this ticket is valid
