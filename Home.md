@@ -19,7 +19,7 @@ Scenario 1: As a Client I want to be able to buy ticket to the show
 7. You should get the email with tickets for demo artist in attachments
 
 ### Turnstile - Supervisor's application for ticket verification
-Scenario 2: As a Supervisor I want to validate ticket
+Scenario 2: As a Supervisor I want to be able to verify valid ticket
 1. Navigate to https://demo.chertopolokh.ru/turnstile from the mobile device
 2. There are two buttons at the bottom of the page - Scan ticket and Manual mode
 3. Press 'Scan ticket'
