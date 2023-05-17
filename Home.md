@@ -52,4 +52,7 @@ Scenario 5: As a Supervisor I want to be able to decline invalid ticket number
 ### Admin panel - App for tracking ticket sales statistics
 Scenario 6: As a Merchant I want to be able to see the results of the sales
 1. Navigate to https://demo.chertopolokh.ru/kabinet/ with demo@chertopolokh.ru login and 12345678 password
-2. 
+2. Navigate to Main dashboard
+3. Verify that user can see two widget - Total Sum of Payments and Last 10 Payments
+    - Total Sum of Payments - total sum of all payments from all tickets
+    - Last 10 Payments - last 10 payments from end users
