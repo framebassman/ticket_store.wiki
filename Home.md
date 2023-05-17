@@ -16,6 +16,14 @@ Scenario 1: As a Client I want to be able to buy ticket to the show
 4. Click "BUY TICKETS"
 5. User should be redirected to the YooMoney page with the credit card and email information form
 6. Fill the credit card and email information and make payment
+    6.1. You can use the following curl request for the emulation real payment:
+
+> curl --location --request POST 'https://demo.chertopolokh.ru/store_api/api/payments' \
+> --header 'Content-Type: application/x-www-form-urlencoded' \
+> --data-urlencode 'email=framebassman@gmail.com' \
+> --data-urlencode 'withdraw_amount=2' \
+> --data-urlencode 'label=Demo artist'
+
 7. You should get the email with tickets for demo artist in attachments
 
 ### Turnstile - Supervisor's application for ticket verification
